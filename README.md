@@ -23,6 +23,7 @@
 - [飞书工具、技能与提示词总索引](https://lu1lprkvmb.feishu.cn/docx/LmfYdYKE5ocYGLx9kbRclTBdnDb)
 - [对外分享文件夹](https://lu1lprkvmb.feishu.cn/drive/folder/Ha34f4cNQl4t7Sds7JzcHWrOnvh)
 - [圣诞树小白实操教程＋提示词（同一篇）](https://lu1lprkvmb.feishu.cn/docx/TlYGdPANcoAn0qxe70vcrzxunHf)
+- [AI学习焚决小白实操教程＋提示词（同一篇）](https://lu1lprkvmb.feishu.cn/docx/Lb7udvlRioFScoxZFrtc9FSfnle)
 
 对外分享统一流程已合并到原 `tangsong-skill-github-publisher`，保留原名称和安装命令。固定开头的唯一真源在飞书，发布时读取最新版本。每件事情只用一篇文档，教程、提示词和技能附件合在一起；默认给小白看，以实操为主。
 
@@ -44,6 +45,7 @@ This repository currently publishes Tang Song workflow skills:
 | `tangsong-opc-offline-event-planner` | Design and execute a first or repeat OPC offline event that creates an onsite result and supports a clear backend next step. | Complete event strategy, recruitment and poster copy, registration questions, project schedule, role and material checklists, onsite agenda, follow-up, recap, and public case card. |
 | `tangsong-community-operations-agent` | Design and operate a private-domain community or group chat from zero to one, or fix an existing one. | Positioning card, the four core assets (group name, announcement, rules, poster copy), operations plan with layering and effort allocation, and a separate boundary and compliance check. |
 | `tangsong-gesture-christmas-tree` | 使用个人照片制作开源3D手势圣诞树。 | 照片替换脚本、部署说明、分层手势验证及分享发布衔接。 |
+| `tangsong-ai-skill-coach` | 把 AI 变成先考后教、陪练模拟、记错题的私人学习教练（AI学习焚决）。 | 学习目标与档案初始化脚本、7步陪练工作流、母提示词与场景陪练库。 |
 
 ## Install
 
@@ -76,6 +78,7 @@ npx -y skills add akaososm-ui/tangsong-skills --skill tangsong-business-content-
 npx -y skills add akaososm-ui/tangsong-skills --skill ai-course-builder -g
 npx -y skills add akaososm-ui/tangsong-skills --skill tangsong-opc-offline-event-planner -g
 npx -y skills add akaososm-ui/tangsong-skills --skill tangsong-community-operations-agent -g
+npx -y skills add akaososm-ui/tangsong-skills --skill tangsong-ai-skill-coach -g
 ```
 
 ## Requirements
@@ -106,6 +109,8 @@ If those companion skills are not installed, the agent can still follow the writ
 `tangsong-skill-github-publisher` 保留原有 GitHub 发布能力，并整合本地、飞书、总索引与GitHub发布。飞书分支需要 lark-cli 或等效连接及用户授权；GitHub需要可用插件或git认证。明确用于对外分享的文档使用最新固定开头，放入指定文件夹，逐篇验证互联网链接只读权限。明确要求仅GitHub或仅本地时保留该范围。
 
 `tangsong-gesture-christmas-tree` 需要原项目源码、本人授权照片与本地HTTP/HTTPS运行环境；模型初始化、模拟关键点测试和真人摄像头测试分别报告。原项目为MIT许可，保留原作者版权；技能不附任何样品人像或模型二进制。
+
+`tangsong-ai-skill-coach` 无需特定外部连接器，支持本地文件工作区或纯对话分节输出；内置 `scripts/init_learning_space.py` 依赖 Python 3 标准库即可运行。方法灵感来自 Greg Isenberg（gregisenberg.com），保留原指南作者版权与来源说明。
 
 `tangsong-knowledge-closet-builder` works best when the user can provide a real business or project context, a consistent content or delivery goal, and an initial set of existing materials. It starts with a minimal staged framework and does not invent business facts or build a complex taxonomy before understanding the user's workflow.
 
@@ -183,6 +188,12 @@ For building or fixing a community:
 
 ```text
 Use $tangsong-community-operations-agent to position my community from zero. Ask me the seven positioning questions first, then produce the group name, announcement, rules, and poster copy, then run the boundary check. Do not write any copy before the positioning is clear.
+```
+
+For practicing any skill with the AI learning coach:
+
+```text
+Use $tangsong-ai-skill-coach to help me build a practice system for a real skill I want to master. Ask me one question at a time and wait for my answer before continuing.
 ```
 
 ## Privacy

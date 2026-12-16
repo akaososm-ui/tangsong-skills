@@ -1,0 +1,4 @@
+interface:
+  display_name: "唐宋 · AI 学习焚决教练"
+  short_description: "先考后教、案例决策、陪练模拟、错题重考，帮你用 AI 真正学会任何技能"
+  default_prompt: "使用 $tangsong-ai-skill-coach，帮我搭一套专属练习方案。先问我想学的技能和真实场景，一次一步，每一步都等我回答后再继续。"
