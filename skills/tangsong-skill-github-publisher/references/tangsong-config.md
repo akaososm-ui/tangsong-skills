@@ -10,6 +10,7 @@
 - index_doc_token：`LmfYdYKE5ocYGLx9kbRclTBdnDb`
 - GitHub：https://github.com/akaososm-ui/tangsong-skills
 - 公开阅读：`external_access=true`、`link_share_entity=anyone_readable`
+- 文档单位：一件事情一篇，教程＋提示词＋附件合在一起；默认小白实操版。
 - 联系微信：`tangsong0099`
 
 不要把这些公开文档token误认为OAuth凭证；禁止保存真正的access_token、refresh_token或登录device code。其他用户安装本技能后应配置自己的目标位置与模板，不默认写入唐宋的账号。

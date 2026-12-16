@@ -22,10 +22,9 @@
 
 - [飞书工具、技能与提示词总索引](https://lu1lprkvmb.feishu.cn/docx/LmfYdYKE5ocYGLx9kbRclTBdnDb)
 - [对外分享文件夹](https://lu1lprkvmb.feishu.cn/drive/folder/Ha34f4cNQl4t7Sds7JzcHWrOnvh)
-- [圣诞树制作教程](https://lu1lprkvmb.feishu.cn/docx/TlYGdPANcoAn0qxe70vcrzxunHf)
-- [圣诞树可复制提示词](https://lu1lprkvmb.feishu.cn/docx/I00rdHk2zoKwuwxFuMXcvD4DnRg)
+- [圣诞树小白实操教程＋提示词（同一篇）](https://lu1lprkvmb.feishu.cn/docx/TlYGdPANcoAn0qxe70vcrzxunHf)
 
-对外分享统一流程已合并到原 `tangsong-skill-github-publisher`，保留原名称和安装命令。固定开头的唯一真源在飞书，发布时读取最新版本。
+对外分享统一流程已合并到原 `tangsong-skill-github-publisher`，保留原名称和安装命令。固定开头的唯一真源在飞书，发布时读取最新版本。每件事情只用一篇文档，教程、提示词和技能附件合在一起；默认给小白看，以实操为主。
 
 This repository currently publishes Tang Song workflow skills:
 
