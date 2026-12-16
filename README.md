@@ -1,16 +1,31 @@
 # tangsong-skills
 
-公开的 AI 工作流 Skill 集合，服务于真实的商业、内容、知识库与交付场景。
+**你好👋 我是唐宋，很高兴认识你。**
 
-## 创作者与联系
+为了保证你能及时获得最新版本，建议添加**【唐宋微信tangsong0099】**，备注**【AI】**，我会给你发放 **AI 学习大礼包**最新版本
 
-创作者：唐宋AI商业教练
+![联系图片](assets/tangsong-contact.jpg)
 
-擅长商业闭环设计，专注于流量变现、产品设计、营销成交与 AI 赋能商业化。
+---
 
-提供线上陪跑、一对一咨询、社群 + 知识库服务。
+我从2025年1月开始自由职业，全网2万+粉丝，技术小白自学AI，Vibe Coding上线个人网站，转型 AI赛道。所以我非常理解AI小白的学习痛苦和难题，希望我的分享可以帮助到你
 
-微信：`tangsong0099`
+我提供AI 账号代充、AI 算力、IP 打造商业变现陪跑，等AI+商业相关的服务，更多介绍：
+
+**个人网站：** https://www.tangsongai.cn/
+
+**业务介绍：** https://mp.weixin.qq.com/s/y04y673sttCwwCkdNTGNcQ
+
+**个人故事：** https://mp.weixin.qq.com/s/GHv-f6ry7OoIWN3fhDEXrw
+
+## 线上资源入口
+
+- [飞书工具、技能与提示词总索引](https://lu1lprkvmb.feishu.cn/docx/LmfYdYKE5ocYGLx9kbRclTBdnDb)
+- [对外分享文件夹](https://lu1lprkvmb.feishu.cn/drive/folder/Ha34f4cNQl4t7Sds7JzcHWrOnvh)
+- [圣诞树制作教程](https://lu1lprkvmb.feishu.cn/docx/TlYGdPANcoAn0qxe70vcrzxunHf)
+- [圣诞树可复制提示词](https://lu1lprkvmb.feishu.cn/docx/I00rdHk2zoKwuwxFuMXcvD4DnRg)
+
+对外分享统一流程已合并到原 `tangsong-skill-github-publisher`，保留原名称和安装命令。固定开头的唯一真源在飞书，发布时读取最新版本。
 
 This repository currently publishes Tang Song workflow skills:
 
@@ -19,7 +34,7 @@ This repository currently publishes Tang Song workflow skills:
 | `student-consultation-content-workflow` | Process a student consultation Feishu minutes link or transcript end to end. | Consultation report archive, material package, Moments draft, WeChat article draft, and short-video scripts. |
 | `tangsong-humanize-writing` | Reduce AI traces in drafts and revise them into a more natural Tang Song style. | Short diagnosis, V2 rewrite, targeted replacement snippets, or edited document status. |
 | `tangsong-getnote-benchmark-video-transcriber` | Incrementally organize videos from a GetNote benchmark blogger knowledge base. | One Markdown file per video, original transcript, review markers, summary, and source metadata. |
-| `tangsong-skill-github-publisher` | Publish local skill folders to a GitHub skills repository. | Public-safety scan, validation, README/VERSION update, push, and npx discovery verification. |
+| `tangsong-skill-github-publisher` | 统一发布对外分享工具、提示词与技能，兼容原GitHub发布流程。 | 本地完整技能、飞书固定开头与互联网只读、唯一总索引、GitHub同步和npx验证。 |
 | `tangsong-knowledge-closet-builder` | Build a minimal AI-callable personal knowledge base around real business outputs. | Material inventory, staged classification, minimal folder framework, reusable assets, and a 7-day action plan. |
 | `tangsong-ai-collaborative-reading` | Read important books with AI section by section from WeRead, paper books, PDFs, EPUBs, web materials, scans, photos, or voice notes. | Reading task sheet, collaboration records, understanding cards, and whole-book synthesis. |
 | `tangsong-viral-content-deconstructor` | Deconstruct benchmark content from Douyin, Xiaohongshu, WeChat, GetNote, Feishu, local files, images, video, audio, or pasted text. | Evidence-grounded teardown card saved to a local content teardown library, with source limits and migration hypotheses. |
@@ -29,6 +44,7 @@ This repository currently publishes Tang Song workflow skills:
 | `ai-course-builder` | Turn real teaching experience, learner problems, and course materials into a reviewable class or curriculum. | Course brief, experience map, outline, teaching package, learner exercises, review gates, and retrospective assets. |
 | `tangsong-opc-offline-event-planner` | Design and execute a first or repeat OPC offline event that creates an onsite result and supports a clear backend next step. | Complete event strategy, recruitment and poster copy, registration questions, project schedule, role and material checklists, onsite agenda, follow-up, recap, and public case card. |
 | `tangsong-community-operations-agent` | Design and operate a private-domain community or group chat from zero to one, or fix an existing one. | Positioning card, the four core assets (group name, announcement, rules, poster copy), operations plan with layering and effort allocation, and a separate boundary and compliance check. |
+| `tangsong-gesture-christmas-tree` | 使用个人照片制作开源3D手势圣诞树。 | 照片替换脚本、部署说明、分层手势验证及分享发布衔接。 |
 
 ## Install
 
@@ -51,6 +67,7 @@ npx -y skills add akaososm-ui/tangsong-skills --skill student-consultation-conte
 npx -y skills add akaososm-ui/tangsong-skills --skill tangsong-humanize-writing -g
 npx -y skills add akaososm-ui/tangsong-skills --skill tangsong-getnote-benchmark-video-transcriber -g
 npx -y skills add akaososm-ui/tangsong-skills --skill tangsong-skill-github-publisher -g
+npx -y skills add akaososm-ui/tangsong-skills --skill tangsong-gesture-christmas-tree -g
 npx -y skills add akaososm-ui/tangsong-skills --skill tangsong-knowledge-closet-builder -g
 npx -y skills add akaososm-ui/tangsong-skills --skill tangsong-ai-collaborative-reading -g
 npx -y skills add akaososm-ui/tangsong-skills --skill tangsong-viral-content-deconstructor -g
@@ -87,7 +104,9 @@ If those companion skills are not installed, the agent can still follow the writ
 
 `ai-course-builder` works from the instructor's real experience, learner problems, evidence, and authorized course materials. It does not require Obsidian, Feishu, or a specific presentation tool. When essential inputs are missing, it returns an intake brief instead of inventing a finished course. It keeps human review gates before visual production or publishing and includes privacy, copyright, and provenance checks.
 
-`tangsong-skill-github-publisher` works best in an environment that has local `git`, GitHub CLI authentication, and a target GitHub skills repository. It can also prepare a local GitHub-ready package when push permissions are not available.
+`tangsong-skill-github-publisher` 保留原有 GitHub 发布能力，并整合本地、飞书、总索引与GitHub发布。飞书分支需要 lark-cli 或等效连接及用户授权；GitHub需要可用插件或git认证。明确用于对外分享的文档使用最新固定开头，放入指定文件夹，逐篇验证互联网链接只读权限。明确要求仅GitHub或仅本地时保留该范围。
+
+`tangsong-gesture-christmas-tree` 需要原项目源码、本人授权照片与本地HTTP/HTTPS运行环境；模型初始化、模拟关键点测试和真人摄像头测试分别报告。原项目为MIT许可，保留原作者版权；技能不附任何样品人像或模型二进制。
 
 `tangsong-knowledge-closet-builder` works best when the user can provide a real business or project context, a consistent content or delivery goal, and an initial set of existing materials. It starts with a minimal staged framework and does not invent business facts or build a complex taxonomy before understanding the user's workflow.
 

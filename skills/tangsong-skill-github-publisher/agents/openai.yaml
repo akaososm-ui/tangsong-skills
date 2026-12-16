@@ -1,4 +1,4 @@
 interface:
-  display_name: "Skill GitHub 发布器"
-  short_description: "把本地Skill校验、清理并发布到GitHub仓库"
-  default_prompt: "Use $tangsong-skill-github-publisher to publish a local skill folder to a GitHub skills repository, update README/VERSION, push it, and verify npx discovery."
+  display_name: "唐宋对外分享发布器"
+  short_description: "统一保存本地技能，发布飞书与GitHub，套用固定开头、开放只读并维护索引"
+  default_prompt: "使用 $tangsong-skill-github-publisher，把这个工具或提示词整理为对外分享产物，保存本地、发布飞书和GitHub，使用固定开头、互联网链接只读权限并更新总索引。"

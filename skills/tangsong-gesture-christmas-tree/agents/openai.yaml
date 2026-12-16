@@ -1,0 +1,4 @@
+interface:
+  display_name: "唐宋 · 3D 手势圣诞树"
+  short_description: "将开源手势圣诞树换成个人照片，完成部署与分层测试并交付链接"
+  default_prompt: "使用 $tangsong-gesture-christmas-tree，用我提供的照片部署 3D 手势圣诞树，验证握拳聚树和捏合放大照片，并如实报告测试范围。"
